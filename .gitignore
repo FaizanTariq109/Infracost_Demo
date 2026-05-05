@@ -1,0 +1,18 @@
+# Terraform state files — never commit these
+# They may contain sensitive data like passwords
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Infracost output files
+infracost-base.json
+infracost-updated.json
+
+# Environment variable files
+*.env
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

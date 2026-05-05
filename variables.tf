@@ -23,7 +23,7 @@ variable "instance_type" {
   type        = string
   default     = "t3.micro"
   # Try changing this to "t3.medium" and re-running:
-  #   infracost diff --path .
+  #   infracost breakdown --path .
   # You will see the monthly cost jump in the output.
 }
 
